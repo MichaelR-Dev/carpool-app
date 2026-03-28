@@ -1,4 +1,5 @@
 import { render } from 'solid-js/web';
+import 'leaflet/dist/leaflet.css';
 import 'solid-devtools';
 
 import App from './app';

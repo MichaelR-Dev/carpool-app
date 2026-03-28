@@ -1,10 +1,10 @@
 import { JSX } from 'solid-js'
-import Canvas from './components/canvas';
+import LeafletMap from './components/LeafletMap';
 
 const App = (): JSX.Element => {
     
     return (
-        <Canvas/>
+        <LeafletMap/>
     )
 }
 
